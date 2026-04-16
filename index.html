@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Aura - Build | Scale | Dominate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="webgl-canvas"></canvas>
+<nav id="navbar">
+  <div class="nav-logo">Core Aura</div>
+
+  <div class="nav-links">
+    <a href="#s0">Home</a>
+    <a href="#s1">About</a>
+    <a href="#s2">Work</a>
+    <a href="#s3">Process</a>
+    <a href="#s4">Contact</a>
+  </div>
+</nav>
+<div id="hud">
+  <div id="hud-pct">000%</div>
+  <div class="progress-bar">
+    <div class="progress-fill" id="prog-fill"></div>
+  </div>
+  <div class="scene-label" id="scene-name">Market 01</div>
+</div>
+
+<button id="theme-toggle" aria-label="Toggle light/dark mode">
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="12" cy="12" r="4" />
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+  </svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+  </svg>
+</button>
+
+<div id="scene-strip">
+  <div class="scene-dot active"></div>
+  <div class="scene-dot"></div>
+  <div class="scene-dot"></div>
+  <div class="scene-dot"></div>
+  <div class="scene-dot"></div>
+</div>
+
+<div id="scroll-container">
+
+  <section id="s0">
+    <div class="text-card">
+
+      <div class="tag">Great ideas deserve great execution Right?</div>
+
+      <h1><span style="color: #51020c;">B</span>UILD<br><span style="color: #51020c;">S</span>CALE<br><span style="color: #51020c;">D</span>ominate</h1>
+
+      <p class="body-text">
+        We turn yours into digital experiences that look good, perform better, and grow with your business — <span style="color: #51020c;">from day one</span>.
+      </p>
+
+      <a class="cta" href="#s1">
+        Contact US!
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 6h10M6 1l5 5-5 5" />
+        </svg>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="s1">
+    <div class="text-card right">
+
+      <div class="h-line"></div>
+
+      <div class="tag">01 — About US</div>
+
+      <h2 class="heading"><span style="color: #51020c;">C</span>ore <span style="color: #51020c;">A</span>ura</h2>
+
+      <p class="body-text">
+         We began as a spark—now it builds flames! ✨ <br>
+        We transform ideas into digital realities, guiding brands from their first step to their strongest presence through design website and marketing that performs.
+      </p>
+
+   
+
+      <div class="stat-row" style="justify-content: flex-end">
+
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Years</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Experiments</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat-num">58+</span>
+          <span class="stat-label">Clients</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section id="s2">
+    <div class="text-card">
+
+      <div class="h-line"></div>
+
+      <div class="tag">02 — Our Services</div>
+
+      <h2>DIGITALIZE<br>YOU!</h2>
+
+      <p class="body-text">
+        Crafting a digital Aura that Speaks, Performs, and Elevates your brand beyond the ordinary.
+      </p>
+
+      <a class="cta" href="#s3">
+        To Know More!
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 6h10M6 1l5 5-5 5" />
+        </svg>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="text-card center">
+
+      <div class="h-line"></div>
+
+      <div class="tag">03 — Blog</div>
+
+      <h2>Shape Your <br>AURA</h2>
+
+      <p class="body-text">
+        Every idea carries an aura waiting to be revealed.
+We explore, design, and refine!
+      </p>
+
+        <a class="cta" href="#s3">
+        To Explore!
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 6h10M6 1l5 5-5 5" />
+        </svg>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="s4">
+    <div class="text-card right">
+
+      <div class="h-line"></div>
+
+      <div class="tag">04 — Contact</div>
+
+      <h2>LET'S<br>DIGITALIZE!</h2>
+
+      <p class="body-text">
+        Curious about how we work?
+       We would love to hear from you.
+      </p>
+
+      <a class="cta" href="#s0">
+        DIGITALIZE Now!
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 6h10M6 1l5 5-5 5" />
+        </svg>
+      </a>
+
+    </div>
+  </section>
+
+</div>
+
+<div id="credit">
+  <a href="https://www.coreaura.com" target="_blank" rel="noopener">
+    Build | Scale | Dominate
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
